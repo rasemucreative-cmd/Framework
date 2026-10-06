@@ -18,8 +18,8 @@
 #include <time.h>
 #include <assert.h>
 
-#include "CastDefines.h"
 #include "LogSystem.h"
+#include "CastDefines.h"
 #include "SafeMemory.h"
 
 

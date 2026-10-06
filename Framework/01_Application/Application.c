@@ -8,6 +8,7 @@
  */
 
 #include "../00_Common/Common.h"
+#include "../00_Common/SafeMemory.h"
 
 #include "Application.h"
 #include "../02_GameLoop/GameLoop.h"
@@ -43,7 +44,7 @@ struct Application{
 void applicationInitialize(WPtrApplication _wptrApplication)
 {
     CUSTOM_ASSERT(*_wptrApplication != NULL,"すでにこのポインタ変数は実体を持っています。");
-    *_wptrApplication = malloc(sizeof(struct Application));
+    *_wptrApplication = SafeMalloc(sizeof(struct Application),__FILE__,__LINE__);
     CUSTOM_ASSERT(*_wptrApplication == NULL,"メモリの確保に失敗しました。");
 
     (*_wptrApplication)->isRunning = APPLICATION_RUNNING;
@@ -64,11 +65,14 @@ void applicationRun(PtrApplication _ptrApplication)
 
 void applicationShutdown(WPtrApplication _wptrApplication)
 {
-    CUSTOM_ASSERT((*_wptrApplication) == NULL,"ポインタ変数に実体がありません。");
+    CUSTOM_ASSERT((*_wptrApplication) == NULL,"Applicationポインタ変数に実体がありません。");
+    CUSTOM_ASSERT((*_wptrApplication)->ptrGameTimer == NULL,"GameTimerポインタ変数に実体がありません。");
+    
+    deleteGameTimer(&((*_wptrApplication)->ptrGameTimer));
 
-    free(*_wptrApplication);
-    (*_wptrApplication) = NULL;
-    _wptrApplication = NULL;
+    SafeFree(_wptrApplication);
+    
+    SafeFreeCheck();
 }
 
 void applicationNoticeShutdown(PtrApplication _ptrApplication)

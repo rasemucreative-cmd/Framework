@@ -11,6 +11,8 @@
 #ifndef __SCENE_H__
 #define __SCENE_H__
 
+#include "../00_Common/Common.h"
+
 typedef struct Functions* PtrSceneFunctions;
 typedef struct Functions** WPtrSceneFunctions;
 
@@ -25,16 +27,16 @@ typedef struct Functions** WPtrSceneFunctions;
  */
 struct Functions{
     /** ユーザー定義のボイドポインタ */
-    void* vprtUserData;
+    TypeData* vprtUserData;
 
     /** ユーザー定義の初期化関数 */
-    int (*initialize)(PtrSceneFunctions,void*);
+    int (*onInitialize)(PtrSceneFunctions);
 
     /** ユーザー定義の更新処理 */
-    PtrSceneFunctions (*update)(double,double);
+    PtrSceneFunctions (*onUpdate)(PtrSceneFunctions,double,double);
 
     /** ユーザー定義のvprtUserDataの処理や自身の解放 */
-    int (*exit)(PtrSceneFunctions);
+    int (*onExit)(PtrSceneFunctions);
 };
 /**
  * @}

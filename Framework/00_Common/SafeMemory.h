@@ -34,10 +34,11 @@ void* SafeMalloc(unsigned long long _size, const char* _cptrFileName, const int 
  */
 void SafeFree(void **_wptr);
 
-#if _DEBUG
-#else
-#endif
-
-
+/**
+ * @brief SafeFreeで解放されなかったオブジェクトを解放する
+ * 
+ * @return 0:メモリレークしそうなポインタを解放/0以外:問題発生
+ */
+unsigned char SafeFreeCheck();
 
 #endif /* __SAFEMEMORY_H__ */

@@ -13,15 +13,15 @@
 #include <assert.h>
 #include <conio.h>
 
-#include "../00_Common/Common.h"
 #include "GameLoop.h"
+#include "../00_Common/Common.h"
 #include "../01_Application/Application.h"
 #include "../04_Scene/Scene.h"
-#include "../../UserProgrameSource/01_Scene/TitleScene.h"
 
 #define FRAMECOUNT_MAX (5000) /**< debug フレームをカウント (GameLoopが機能しているか確認) */
 
 PtrSceneFunctions gCurrentScene = NULL;
+PtrSceneFunctions gNextScene = NULL;
 
 /**
  * @fn initialize
@@ -40,7 +40,7 @@ void gameLoop(struct Application* _ptrApplication)
     CUSTOM_ASSERT(_ptrApplication == NULL,"Applicationの実体がありません");
 
     int result = initialize();
-    if(result < 0) return;
+    if(result != 1) return;
 
     long frameCount = 0;
 
@@ -55,5 +55,29 @@ void gameLoop(struct Application* _ptrApplication)
         PtrGameTimer ptrTimer = getGameTimer(_ptrApplication);
         updateTimer(ptrTimer);
         printf("FPS: %.08lf\n",getFPSTimer(ptrTimer));
+        gNextScene = gCurrentScene->onUpdate(
+            gCurrentScene,
+            getDeltaTime(ptrTimer),
+            getElapceTime(ptrTimer));
+
+        if(gNextScene != NULL){
+            int result = gCurrentScene->onExit(gCurrentScene);
+            if(result == 1){
+                puts("CurrentScene Member Release");
+                result = gNextScene->onInitialize(gNextScene);
+                if(result == 1){
+                    SafeFree(&gCurrentScene);
+                    gCurrentScene = gNextScene;
+                    gNextScene = NULL;
+                }else{
+                    CUSTOM_ASSERT(result,"NextSceneの初期化に失敗しました。");
+                    return ;
+                }
+            }else{
+                CUSTOM_ASSERT(result,"CurrentSceneの終了処理に失敗しました。");
+                return ;
+            }
+
+        }
     }
 }

@@ -20,23 +20,25 @@
 
 int SceneInitialize(WPtrSceneFunctions _wptrSceneFunctions){
 
-    *_wptrSceneFunctions = malloc(sizeof(struct Functions));
+    *_wptrSceneFunctions = SafeMalloc(sizeof(struct Functions),__FILE__,__LINE__);
     CUSTOM_ASSERT((*_wptrSceneFunctions) == NULL, "SceneFunctionsの生成に失敗しました");
-    (*_wptrSceneFunctions)->initialize = titleInitialize;
-    (*_wptrSceneFunctions)->update = titleUpdate;
-    (*_wptrSceneFunctions)->exit = titleExit;
+    (*_wptrSceneFunctions)->onInitialize = titleInitialize;
+    (*_wptrSceneFunctions)->onUpdate = titleUpdate;
+    (*_wptrSceneFunctions)->onExit = titleExit;
     (*_wptrSceneFunctions)->vprtUserData = NULL;
-    int result = (*_wptrSceneFunctions)->initialize(*_wptrSceneFunctions,NULL);
+    int result = (*_wptrSceneFunctions)->onInitialize(*_wptrSceneFunctions);
 
     return result;
 }
 
 PtrSceneFunctions SceneUpdate(PtrSceneFunctions _ptrSceneFunctions, double _deltaTime, double _elapcedTime)
 {
-    return _ptrSceneFunctions->update(_deltaTime,_elapcedTime);
+    return _ptrSceneFunctions->onUpdate(_ptrSceneFunctions,_deltaTime,_elapcedTime);
 }
 
 int SceneExit(WPtrSceneFunctions _wptrSceneFunctions)
 {
-    return (*_wptrSceneFunctions)->exit(*_wptrSceneFunctions);
+    int result = (*_wptrSceneFunctions)->onExit(*_wptrSceneFunctions);
+    SafeFree((*_wptrSceneFunctions));
+    return result;
 }

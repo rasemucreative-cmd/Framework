@@ -71,7 +71,7 @@ PtrGameTimer createGameTimer()
 {
     PtrGameTimer ptrTime = NULL;
     CUSTOM_ASSERT(ptrTime != NULL,"このポインタはすでにアドレスを保持しています。");
-    ptrTime = malloc(sizeof(struct Timer));
+    ptrTime = SafeMalloc(sizeof(struct Timer),__FILE__,__LINE__);
     CUSTOM_ASSERT(ptrTime == NULL,"ptrTimeの生成に失敗しました。");
     initializeGameTimer(ptrTime);
     return ptrTime;
@@ -80,9 +80,7 @@ PtrGameTimer createGameTimer()
 void deleteGameTimer(WPtrGameTimer _wptrTimer){
     CUSTOM_ASSERT(_wptrTimer == NULL, "_wptrTimerはどこのアドレスも指していません。");
     CUSTOM_ASSERT((*_wptrTimer) == NULL,"*_wptrTimerの指すアドレスが不正です。");
-    free(*_wptrTimer);
-    (*_wptrTimer) = NULL;
-    _wptrTimer = NULL;
+    SafeFree(_wptrTimer);
 }
 
 void updateTimer(PtrGameTimer _ptrTimer){
@@ -121,3 +119,7 @@ double getFrameRate(const PtrGameTimer _cptrTimer){
 double getDeltaTime(const PtrGameTimer _cptrTimer){
     return _cptrTimer->deltaTime;
 }
+double getElapceTime(const PtrGameTimer _cptrTimer){
+    return _cptrTimer->elapsedTime;
+}
+

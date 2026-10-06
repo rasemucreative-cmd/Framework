@@ -19,6 +19,8 @@
 #ifndef __CASTDEFINES_H__
 #define __CASTDEFINES_H__
 
+#include "LogSystem.h"
+
 /**
  * @brief - ユーザーが定義した情報をvoid*にアドレスを格納し型の名前から
  * 　　　　  変換した識別用IDをキャスト時に使います
@@ -57,9 +59,7 @@ void SafeFree(void **_wptr);
  * 
  */
 #define TYPE_ID(type)\
-_Generic(((type*)0),\
-type*: convertEndian(0,STRINGFY(type),strlen(STRINGFY(type))),\
-default: 0)
+    convertEndian(0,STRINGFY(type),strlen(STRINGFY(type)))
 
 /**
  * @brief ユーザー定義された変数をTypeDataにIDとアドレスで保持させる
@@ -81,9 +81,8 @@ default: 0)
  * 
  */
 #define TYPE_DATA_CREATE(userType,userData,dataName)\
-    userType* userData = \
-    SafeMalloc(sizeof(userType),__FILE__,__LINE__);\
-    TypeData dataName = { 0, (void*)(userData) };
+    (userType) userData = (userType)SafeMalloc(sizeof(userType),__FILE__,__LINE__);\
+    TypeData* dataName = (TypeData*)SafeMalloc(sizeof(TypeData),__FILE__,__LINE__);
 
 /**
  * @brief 安全に型の変換をするためのマクロ
@@ -94,5 +93,20 @@ default: 0)
 ((TYPE_ID(type) == (typeID)) ? \
     (type*)((typedData).this) : NULL)
 
+/**
+ * @brief 安全にTypeDataからユーザーデータを取得する
+ *        1. マクロ引数がTypeDataであるかまたそのポインタのアドレスが有効か確認する
+ *        2. TypeDataのアドレスが有効でかつマクロ引数castTypeとtypeIDが一致するか確認する。
+ *        3. 上記の条件が一致する場合TypeDataのユーザーデータをcastTypeでキャストする。
+ * 
+ * @param[in]     typeData    ユーザーデータをIDで管理保存している
+ * @param[in,out] castedData  TypeDataに預けているユーザーデータ
+ * @param[in]     castType    ユーザーデータの本来の型
+ */
+#define SAFE_POINTER_CAST(typeData,castedData,castType) \
+    if(typeData == NULL) { CUSTOM_ASSERT(!(typeData == NULL),("TypeDataのアドレスが不正です。")); }\
+    if(TYPE_ID(castType) != ((TypeData*)typeData)->typeID){ CUSTOM_ASSERT(!(TYPE_ID(castType) != ((TypeData*)typeData)->typeID),\
+                ("TypeDataが保持しているIDとTypeIDが一致しませんでした。")); }\
+    ((castType)castedData) = (castType)(((TypeData*)typeData)->this);\
 
 #endif /* __CASTDEFINES_H__ */

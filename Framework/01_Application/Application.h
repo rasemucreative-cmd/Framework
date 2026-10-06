@@ -36,6 +36,7 @@ typedef struct Application **WPtrApplication;
  * 
  */
 typedef struct Timer *PtrGameTimer;
+
 /**
  * @fn applicationNoticedIsRunning.
  *

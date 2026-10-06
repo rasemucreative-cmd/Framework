@@ -4,6 +4,8 @@
  * @brief ゲーム内時間管理
  * @version 0.1.0
  * @date 2026-09-28
+ * @par 変更履歴
+ *      - 2026-10-06: getElapseTimeを追加
  * 
  * @copyright Copyright (c) 2026
  * 
@@ -69,6 +71,7 @@ double getFrameRate(const PtrGameTimer);
  */
 double getDeltaTime(const PtrGameTimer);
 
+double getElapceTime(const PtrGameTimer);
 /**
  * @}
  */
