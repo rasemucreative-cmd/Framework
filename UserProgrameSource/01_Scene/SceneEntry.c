@@ -39,6 +39,6 @@ PtrSceneFunctions SceneUpdate(PtrSceneFunctions _ptrSceneFunctions, double _delt
 int SceneExit(WPtrSceneFunctions _wptrSceneFunctions)
 {
     int result = (*_wptrSceneFunctions)->onExit(*_wptrSceneFunctions);
-    SafeFree((*_wptrSceneFunctions));
+    SafeFree((_wptrSceneFunctions));
     return result;
 }

@@ -58,10 +58,9 @@ void initializeGameTimer(PtrGameTimer _ptrTimer){
 
     _ptrTimer->deltaTime = 0.0;
     _ptrTimer->elapsedTime = 0.0;
-
     _ptrTimer->fps = 0.0;
     _ptrTimer->frameRate = 0.0;
-
+    _ptrTimer->frameCount = 0;
     _ptrTimer->previousTime = 0;
     _ptrTimer->fpsTimer = 0;
     _ptrTimer->fpsElapsed = 0;
@@ -80,7 +79,7 @@ PtrGameTimer createGameTimer()
 void deleteGameTimer(WPtrGameTimer _wptrTimer){
     CUSTOM_ASSERT(_wptrTimer == NULL, "_wptrTimerはどこのアドレスも指していません。");
     CUSTOM_ASSERT((*_wptrTimer) == NULL,"*_wptrTimerの指すアドレスが不正です。");
-    SafeFree(_wptrTimer);
+    SafeFree((void**)_wptrTimer);
 }
 
 void updateTimer(PtrGameTimer _ptrTimer){

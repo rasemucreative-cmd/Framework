@@ -1,0 +1,62 @@
+[
+{
+  "directory": "D:/210411-19/workspace/Programing/For Beginners' Records/01_workspace/04_FrameworkRecording/build/debug",
+  "command": "\"C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.51.36231\\bin\\Hostx64\\x64\\cl.exe\"  /nologo /DWIN32 /D_WINDOWS /W3 /MDd /Zi /Ob0 /Od /RTC1 /FoCMakeFiles\\Framework.dir\\Framework\\main.c.obj /FdCMakeFiles\\Framework.dir\\ /FS -c \"D:\\210411-19\\workspace\\Programing\\For Beginners' Records\\01_workspace\\04_FrameworkRecording\\Framework\\main.c\"",
+  "file": "D:/210411-19/workspace/Programing/For Beginners' Records/01_workspace/04_FrameworkRecording/Framework/main.c",
+  "output": "D:/210411-19/workspace/Programing/For Beginners' Records/01_workspace/04_FrameworkRecording/build/debug/CMakeFiles/Framework.dir/Framework/main.c.obj"
+},
+{
+  "directory": "D:/210411-19/workspace/Programing/For Beginners' Records/01_workspace/04_FrameworkRecording/build/debug",
+  "command": "\"C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.51.36231\\bin\\Hostx64\\x64\\cl.exe\"  /nologo /DWIN32 /D_WINDOWS /W3 /MDd /Zi /Ob0 /Od /RTC1 /FoCMakeFiles\\Framework.dir\\Framework\\00_Common\\castDefines.c.obj /FdCMakeFiles\\Framework.dir\\ /FS -c \"D:\\210411-19\\workspace\\Programing\\For Beginners' Records\\01_workspace\\04_FrameworkRecording\\Framework\\00_Common\\castDefines.c\"",
+  "file": "D:/210411-19/workspace/Programing/For Beginners' Records/01_workspace/04_FrameworkRecording/Framework/00_Common/castDefines.c",
+  "output": "D:/210411-19/workspace/Programing/For Beginners' Records/01_workspace/04_FrameworkRecording/build/debug/CMakeFiles/Framework.dir/Framework/00_Common/castDefines.c.obj"
+},
+{
+  "directory": "D:/210411-19/workspace/Programing/For Beginners' Records/01_workspace/04_FrameworkRecording/build/debug",
+  "command": "\"C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.51.36231\\bin\\Hostx64\\x64\\cl.exe\"  /nologo /DWIN32 /D_WINDOWS /W3 /MDd /Zi /Ob0 /Od /RTC1 /FoCMakeFiles\\Framework.dir\\Framework\\00_Common\\LogSystem.c.obj /FdCMakeFiles\\Framework.dir\\ /FS -c \"D:\\210411-19\\workspace\\Programing\\For Beginners' Records\\01_workspace\\04_FrameworkRecording\\Framework\\00_Common\\LogSystem.c\"",
+  "file": "D:/210411-19/workspace/Programing/For Beginners' Records/01_workspace/04_FrameworkRecording/Framework/00_Common/LogSystem.c",
+  "output": "D:/210411-19/workspace/Programing/For Beginners' Records/01_workspace/04_FrameworkRecording/build/debug/CMakeFiles/Framework.dir/Framework/00_Common/LogSystem.c.obj"
+},
+{
+  "directory": "D:/210411-19/workspace/Programing/For Beginners' Records/01_workspace/04_FrameworkRecording/build/debug",
+  "command": "\"C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.51.36231\\bin\\Hostx64\\x64\\cl.exe\"  /nologo /DWIN32 /D_WINDOWS /W3 /MDd /Zi /Ob0 /Od /RTC1 /FoCMakeFiles\\Framework.dir\\Framework\\00_Common\\SafeMemory.c.obj /FdCMakeFiles\\Framework.dir\\ /FS -c \"D:\\210411-19\\workspace\\Programing\\For Beginners' Records\\01_workspace\\04_FrameworkRecording\\Framework\\00_Common\\SafeMemory.c\"",
+  "file": "D:/210411-19/workspace/Programing/For Beginners' Records/01_workspace/04_FrameworkRecording/Framework/00_Common/SafeMemory.c",
+  "output": "D:/210411-19/workspace/Programing/For Beginners' Records/01_workspace/04_FrameworkRecording/build/debug/CMakeFiles/Framework.dir/Framework/00_Common/SafeMemory.c.obj"
+},
+{
+  "directory": "D:/210411-19/workspace/Programing/For Beginners' Records/01_workspace/04_FrameworkRecording/build/debug",
+  "command": "\"C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.51.36231\\bin\\Hostx64\\x64\\cl.exe\"  /nologo /DWIN32 /D_WINDOWS /W3 /MDd /Zi /Ob0 /Od /RTC1 /FoCMakeFiles\\Framework.dir\\Framework\\01_Application\\Application.c.obj /FdCMakeFiles\\Framework.dir\\ /FS -c \"D:\\210411-19\\workspace\\Programing\\For Beginners' Records\\01_workspace\\04_FrameworkRecording\\Framework\\01_Application\\Application.c\"",
+  "file": "D:/210411-19/workspace/Programing/For Beginners' Records/01_workspace/04_FrameworkRecording/Framework/01_Application/Application.c",
+  "output": "D:/210411-19/workspace/Programing/For Beginners' Records/01_workspace/04_FrameworkRecording/build/debug/CMakeFiles/Framework.dir/Framework/01_Application/Application.c.obj"
+},
+{
+  "directory": "D:/210411-19/workspace/Programing/For Beginners' Records/01_workspace/04_FrameworkRecording/build/debug",
+  "command": "\"C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.51.36231\\bin\\Hostx64\\x64\\cl.exe\"  /nologo /DWIN32 /D_WINDOWS /W3 /MDd /Zi /Ob0 /Od /RTC1 /FoCMakeFiles\\Framework.dir\\Framework\\02_GameLoop\\GameLoop.c.obj /FdCMakeFiles\\Framework.dir\\ /FS -c \"D:\\210411-19\\workspace\\Programing\\For Beginners' Records\\01_workspace\\04_FrameworkRecording\\Framework\\02_GameLoop\\GameLoop.c\"",
+  "file": "D:/210411-19/workspace/Programing/For Beginners' Records/01_workspace/04_FrameworkRecording/Framework/02_GameLoop/GameLoop.c",
+  "output": "D:/210411-19/workspace/Programing/For Beginners' Records/01_workspace/04_FrameworkRecording/build/debug/CMakeFiles/Framework.dir/Framework/02_GameLoop/GameLoop.c.obj"
+},
+{
+  "directory": "D:/210411-19/workspace/Programing/For Beginners' Records/01_workspace/04_FrameworkRecording/build/debug",
+  "command": "\"C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.51.36231\\bin\\Hostx64\\x64\\cl.exe\"  /nologo /DWIN32 /D_WINDOWS /W3 /MDd /Zi /Ob0 /Od /RTC1 /FoCMakeFiles\\Framework.dir\\Framework\\03_Timer\\Timer.c.obj /FdCMakeFiles\\Framework.dir\\ /FS -c \"D:\\210411-19\\workspace\\Programing\\For Beginners' Records\\01_workspace\\04_FrameworkRecording\\Framework\\03_Timer\\Timer.c\"",
+  "file": "D:/210411-19/workspace/Programing/For Beginners' Records/01_workspace/04_FrameworkRecording/Framework/03_Timer/Timer.c",
+  "output": "D:/210411-19/workspace/Programing/For Beginners' Records/01_workspace/04_FrameworkRecording/build/debug/CMakeFiles/Framework.dir/Framework/03_Timer/Timer.c.obj"
+},
+{
+  "directory": "D:/210411-19/workspace/Programing/For Beginners' Records/01_workspace/04_FrameworkRecording/build/debug",
+  "command": "\"C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.51.36231\\bin\\Hostx64\\x64\\cl.exe\"  /nologo /DWIN32 /D_WINDOWS /W3 /MDd /Zi /Ob0 /Od /RTC1 /FoCMakeFiles\\Framework.dir\\Framework\\04_Scene\\Scene.c.obj /FdCMakeFiles\\Framework.dir\\ /FS -c \"D:\\210411-19\\workspace\\Programing\\For Beginners' Records\\01_workspace\\04_FrameworkRecording\\Framework\\04_Scene\\Scene.c\"",
+  "file": "D:/210411-19/workspace/Programing/For Beginners' Records/01_workspace/04_FrameworkRecording/Framework/04_Scene/Scene.c",
+  "output": "D:/210411-19/workspace/Programing/For Beginners' Records/01_workspace/04_FrameworkRecording/build/debug/CMakeFiles/Framework.dir/Framework/04_Scene/Scene.c.obj"
+},
+{
+  "directory": "D:/210411-19/workspace/Programing/For Beginners' Records/01_workspace/04_FrameworkRecording/build/debug",
+  "command": "\"C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.51.36231\\bin\\Hostx64\\x64\\cl.exe\"  /nologo /DWIN32 /D_WINDOWS /W3 /MDd /Zi /Ob0 /Od /RTC1 /FoCMakeFiles\\Framework.dir\\UserProgrameSource\\01_Scene\\SceneEntry.c.obj /FdCMakeFiles\\Framework.dir\\ /FS -c \"D:\\210411-19\\workspace\\Programing\\For Beginners' Records\\01_workspace\\04_FrameworkRecording\\UserProgrameSource\\01_Scene\\SceneEntry.c\"",
+  "file": "D:/210411-19/workspace/Programing/For Beginners' Records/01_workspace/04_FrameworkRecording/UserProgrameSource/01_Scene/SceneEntry.c",
+  "output": "D:/210411-19/workspace/Programing/For Beginners' Records/01_workspace/04_FrameworkRecording/build/debug/CMakeFiles/Framework.dir/UserProgrameSource/01_Scene/SceneEntry.c.obj"
+},
+{
+  "directory": "D:/210411-19/workspace/Programing/For Beginners' Records/01_workspace/04_FrameworkRecording/build/debug",
+  "command": "\"C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.51.36231\\bin\\Hostx64\\x64\\cl.exe\"  /nologo /DWIN32 /D_WINDOWS /W3 /MDd /Zi /Ob0 /Od /RTC1 /FoCMakeFiles\\Framework.dir\\UserProgrameSource\\01_Scene\\TitleScene.c.obj /FdCMakeFiles\\Framework.dir\\ /FS -c \"D:\\210411-19\\workspace\\Programing\\For Beginners' Records\\01_workspace\\04_FrameworkRecording\\UserProgrameSource\\01_Scene\\TitleScene.c\"",
+  "file": "D:/210411-19/workspace/Programing/For Beginners' Records/01_workspace/04_FrameworkRecording/UserProgrameSource/01_Scene/TitleScene.c",
+  "output": "D:/210411-19/workspace/Programing/For Beginners' Records/01_workspace/04_FrameworkRecording/build/debug/CMakeFiles/Framework.dir/UserProgrameSource/01_Scene/TitleScene.c.obj"
+}
+]

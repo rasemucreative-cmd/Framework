@@ -68,10 +68,13 @@ void applicationShutdown(WPtrApplication _wptrApplication)
     CUSTOM_ASSERT((*_wptrApplication) == NULL,"Applicationポインタ変数に実体がありません。");
     CUSTOM_ASSERT((*_wptrApplication)->ptrGameTimer == NULL,"GameTimerポインタ変数に実体がありません。");
     
-    deleteGameTimer(&((*_wptrApplication)->ptrGameTimer));
+    if((*_wptrApplication)->ptrGameTimer == NULL){
+        SafeFree(_wptrApplication);
+    }else{
+        deleteGameTimer(&((*_wptrApplication)->ptrGameTimer));
+        SafeFree(_wptrApplication);
+    }
 
-    SafeFree(_wptrApplication);
-    
     SafeFreeCheck();
 }
 

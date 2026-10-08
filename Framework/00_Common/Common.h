@@ -22,5 +22,4 @@
 #include "CastDefines.h"
 #include "SafeMemory.h"
 
-
 #endif /* __COMMON_H__ */

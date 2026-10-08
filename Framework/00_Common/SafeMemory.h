@@ -15,6 +15,21 @@
 #ifndef __SAFEMEMORY_H__
 #define __SAFEMEMORY_H__
 
+#define _CRTDBG_MAP_ALLOC
+#include <stdlib.h>
+#include <crtdbg.h>
+
+#if _DEBUG | DEBUG
+#undef malloc
+#undef free
+#define malloc(s) _malloc_dbg((s),_NORMAL_BLOCK,__FILE__,__LINE__)
+#define free(p) _free_dbg((p),_NORMAL_BLOCK)
+#else
+malloc(s)
+free(p)
+#endif
+
+
 typedef struct _PointerPools PointerPools;
 
 /**
