@@ -9,7 +9,7 @@
 
 #include <time.h>
 
-#include "../../Include/03_Timer/Timer.h"
+#include <Timer.h>
 #include <Common.h>
 
 #define TIMER_TARGET_FPS (60.0)
