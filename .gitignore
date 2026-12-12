@@ -1,0 +1,10 @@
+build/
+*.obj
+*.pdb
+*.ilk
+*.exe
+*.lib
+Document/html/
+Document/latex/
+Document/DoxyFile.log
+Framework_ver_Rendering.zip

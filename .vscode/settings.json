@@ -13,5 +13,8 @@
         "MANIFEST.in",
         "source.c",
         "header.h"
-    ]
+    ],
+    "C_Cpp.errorSquiggles": "enabled",
+    "C_Cpp.default.configurationProvider": "ms-vscode.cmake-tools",
+    "files.trimTrailingWhitespace": true
 }

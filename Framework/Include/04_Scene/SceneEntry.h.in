@@ -1,0 +1,17 @@
+/**
+ * @file SceneEntry.h
+ * @author ラセム
+ * @brief
+ * @version 0.1
+ * @date 2026-10-28
+ * @copyright Copyright (c) 2026
+ */
+#ifndef __SCENE_ENTRY_H__
+#define __SCENE_ENTRY_H__
+
+#include <SceneDefinition.h>
+
+const SceneDefinition* SceneEntry_GetStartupScene(void);
+const SceneDefinition* SceneEntry_Find(const char* _cptrSceneName);
+
+#endif

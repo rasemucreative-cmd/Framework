@@ -12,12 +12,11 @@
  */
 #ifndef __TITLESCENE_H__
 #define __TITLESCENE_H__
-#include "../../Framework/04_Scene/Scene.h"
-#include "../../Framework/00_Common/Common.h"
+#include <SceneContext.h>
 
-int titleInitialize(PtrSceneFunctions _ptrScene);
-PtrSceneFunctions titleUpdate(PtrSceneFunctions _ptrScene, double _deltaTime, double _elapceTime);
-int titleExit(PtrSceneFunctions _ptrScene);
+int TitleScene_Initialize(void);
+int TitleScene_Update(const SceneContext* _ptrScene, double _deltaTime, double _elapceTime);
+int TitleScene_Exit(void);
 
 #endif /* __TITLESCENE_H__ */
 

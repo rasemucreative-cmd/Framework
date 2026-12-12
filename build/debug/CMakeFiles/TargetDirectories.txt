@@ -1,3 +1,0 @@
-D:/210411-19/workspace/Programing/For Beginners' Records/01_workspace/04_FrameworkRecording/build/debug/CMakeFiles/Framework.dir
-D:/210411-19/workspace/Programing/For Beginners' Records/01_workspace/04_FrameworkRecording/build/debug/CMakeFiles/edit_cache.dir
-D:/210411-19/workspace/Programing/For Beginners' Records/01_workspace/04_FrameworkRecording/build/debug/CMakeFiles/rebuild_cache.dir

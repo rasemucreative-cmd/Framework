@@ -1,0 +1,48 @@
+/**
+ * @file SceneEntry.c
+ * @author Rasemu
+ * @brief シーン処理とシーン構造体
+ * @note ユーザーがシーン構造体のフォーマットに沿って自由に処理を実装して
+ *       各シーン関数を設定できる
+ *
+ * @version 0.1.0
+ * @date 2026-09-29
+ *
+ * @copyright Copyright (c) 2026
+ *
+ */
+
+#include <stddef.h>
+#include <string.h>
+#include <SceneEntry.h>
+#include <SceneDefinition.h>
+#include <SceneManager.h>
+
+@SCENE_DECLARATIONS@
+
+static const SceneDefinition gSceneDefinitions[] = {
+    @SCENE_DEFINITIONS@
+};
+
+#define SCENE_COUNT \
+        (sizeof(gSceneDefinitions) / sizeof(gSceneDefinitions[0]))
+
+const SceneDefinition* SceneEntry_Find(
+    const char* _cptrSceneName
+){
+    if(_cptrSceneName == NULL){
+        return NULL;
+    }
+
+    for(size_t i = 0; i < SCENE_COUNT; ++i){
+        if(strcmp(gSceneDefinitions[i].name,_cptrSceneName) == 0){
+            return &gSceneDefinitions[i];
+        }
+    }
+
+    return NULL;
+}
+
+const SceneDefinition* SceneEntry_GetStartupScene(void){
+    return SceneEntry_Find("@FRAMEWORK_STARTUP_SCENE@");
+}
